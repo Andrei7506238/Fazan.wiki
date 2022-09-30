@@ -1,6 +1,8 @@
 ### Lista de cuvinte care poate fi folosita pentru blocare (forma de baza, fara diacritice - 10862 cuvinte):  
 Puteti gasi mai multe informatii despre acest mod [aici](https://github.com/Andrei7506238/Fazan/wiki/Modul-Extra)
+
 ________
+
 | Prefix | Cuvinte pentru blocare |
 | --- | --- |  
 | aa | |  
