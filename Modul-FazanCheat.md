@@ -18,6 +18,7 @@ Programul va recomanda jucatorului un cuvant care sa dea dificultati urmatorului
 ## Instructiuni mod de joc
 - Introdu cuvantul adversarului aflat inaintea ta pentru a sugera un cuvant cu numar cat mai mic de posibilitati de continuare pentru urmatorul jucator.
 - In mod implicit se va verifica daca cuvantul adversarului exista si va afisa un mesaj in cazul in care acesta nu se afla in lista. Pentru a anula acest lucru adauga * dupa cuvant, fortand procesarea si recomandarea unui cuvant nou pentru urmatorul adversar.
+- Introdu cuvantul ```0``` pentru a opri jocul
 
 ___
 # Detalii implementare
