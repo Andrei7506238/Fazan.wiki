@@ -1,5 +1,5 @@
 Instructiuni de folosire/detalii de implementare:
- - [Modul fazan cheat]()
+ - [Modul fazan cheat](https://github.com/Andrei7506238/Fazan/wiki/Modul-FazanCheat)
  - [Modul extra]()
  - [Incarcare cuvinte alta limba]()
 
