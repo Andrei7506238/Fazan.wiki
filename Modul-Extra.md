@@ -12,4 +12,4 @@ La fiecare pas se alege unul din cuvintele pentru care sufix garanteaza cele mai
 
 Desi este posibil ca solutia sa nu fie cea mai lunga, rezultatul generat de acest simplu algoritm este destul de interesant: Lista de cuvinte cu forma flexionara contine 706320 de cuvinte ( dar 30300 dintre acestea sunt cuvinte folosite la blocare si nu pot aparea in interiorul lantului) iar solutia gasita de algoritmul heuristic contine 49047 de cuvinte, ceea ce inseamna ca putem forma un lant cu **cel putin** 6.94% din cuvintele din limba romana intr-un joc de Fazan, fara a ne repeta.
 
-Acest lant poate fi gasit aici: [BAZA]() | [FLEX]()
+Acest lant poate fi gasit aici: [BAZA](https://github.com/Andrei7506238/Fazan/wiki/Cel-mai-lung-lant-%5BBAZA%5D) | [FLEX](https://github.com/Andrei7506238/Fazan/wiki/Cel-mai-lung-lant-%5BFLEX%5D)
